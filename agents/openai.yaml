@@ -1,0 +1,4 @@
+interface:
+  display_name: "BTW"
+  short_description: "Append a side instruction to the current run without derailing the active implementation"
+  default_prompt: "Use $btw when the user adds a follow-up instruction that should be treated as an additive requirement instead of replacing the current task. Keep the current implementation moving, append the new requirement to the active execution queue, finish the current atomic checkpoint, then complete and verify both the original work and the appended work."
